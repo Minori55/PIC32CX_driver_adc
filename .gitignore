@@ -1,0 +1,22 @@
+# MPLAB X / XC32
+dist/
+build/
+debug/
+.generated_files/
+queuelogs/
+
+# Output files
+*.o
+*.elf
+*.hex
+*.map
+
+# Logs
+*.log
+*.inx
+
+# MPLAB user files
+nbproject/private/
+
+# Backup
+*.bak*
